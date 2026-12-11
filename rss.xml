@@ -5,8 +5,15 @@
     <link>https://blog.justcalculators.app/</link>
     <description>Practical guides and tips for using everyday calculators.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 23:19:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:50:23 +0000</lastBuildDate>
     <atom:link href="https://blog.justcalculators.app/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mastering the Treynor Ratio: Evaluating Risk-Adjusted Returns and Portfolio Efficiency</title>
+      <link>https://blog.justcalculators.app/posts/2026-12-11-mastering-the-treynor-ratio-evaluating-risk-adjusted-returns.html</link>
+      <guid isPermaLink="true">https://blog.justcalculators.app/posts/2026-12-11-mastering-the-treynor-ratio-evaluating-risk-adjusted-returns.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:50:23 +0000</pubDate>
+      <description>Understanding Risk-Adjusted Performance Beyond Absolute Returns In modern asset management, evaluating an investment based purely on its raw headline retur</description>
+    </item>
     <item>
       <title>Understanding Waist-to-Hip Ratio: A Practical Guide to Measuring Body Composition and Long-Term Health</title>
       <link>https://blog.justcalculators.app/posts/2026-12-10-understanding-waist-to-hip-ratio-a-practical-guide-to-measur.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://blog.justcalculators.app/posts/2026-11-21-comprehensive-guide-to-using-the-ira-calculator.html</guid>
       <pubDate>Sat, 21 Nov 2026 15:44:36 +0000</pubDate>
       <description>Understanding Your Numbers with the IRA Calculator When managing everyday planning, projections, and personal estimates, having a reliable ira calculator m</description>
-    </item>
-    <item>
-      <title>Comprehensive Guide to Using the Estate Tax Calculator</title>
-      <link>https://blog.justcalculators.app/posts/2026-11-20-comprehensive-guide-to-using-the-estate-tax-calculator.html</link>
-      <guid isPermaLink="true">https://blog.justcalculators.app/posts/2026-11-20-comprehensive-guide-to-using-the-estate-tax-calculator.html</guid>
-      <pubDate>Fri, 20 Nov 2026 16:28:58 +0000</pubDate>
-      <description>Understanding Your Numbers with the Estate Tax Calculator When managing everyday planning, projections, and personal estimates, having a reliable and acces</description>
     </item>
   </channel>
 </rss>
