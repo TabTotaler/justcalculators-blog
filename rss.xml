@@ -5,8 +5,15 @@
     <link>https://blog.justcalculators.app/</link>
     <description>Practical guides and tips for using everyday calculators.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:44:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:29:38 +0000</lastBuildDate>
     <atom:link href="https://blog.justcalculators.app/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mastering Downside Risk: A Comprehensive Guide to the Sortino Ratio</title>
+      <link>https://blog.justcalculators.app/posts/2026-12-18-mastering-downside-risk-a-comprehensive-guide-to-the-sortino.html</link>
+      <guid isPermaLink="true">https://blog.justcalculators.app/posts/2026-12-18-mastering-downside-risk-a-comprehensive-guide-to-the-sortino.html</guid>
+      <pubDate>Fri, 18 Dec 2026 14:29:38 +0000</pubDate>
+      <description>Why Downside Risk Matters More Than Standard Volatility Traditional portfolio theory frequently treats all volatility as equal. Standard risk-adjusted metr</description>
+    </item>
     <item>
       <title>Comprehensive Guide to Using the Body Surface Area (BSA) Calculator</title>
       <link>https://blog.justcalculators.app/posts/2026-12-17-comprehensive-guide-to-using-the-body-surface-area-bsa-calcu.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://blog.justcalculators.app/posts/2026-11-27-comprehensive-guide-to-using-the-value-at-risk-calculator.html</guid>
       <pubDate>Fri, 27 Nov 2026 17:43:23 +0000</pubDate>
       <description>Understanding Your Numbers with the Value at Risk Calculator When managing everyday planning, projections, and personal estimates, having a reliable value </description>
-    </item>
-    <item>
-      <title>Comprehensive Guide to Using the Dollar-Cost Averaging Calculator</title>
-      <link>https://blog.justcalculators.app/posts/2026-11-26-comprehensive-guide-to-using-the-dollar-cost-averaging-calcu.html</link>
-      <guid isPermaLink="true">https://blog.justcalculators.app/posts/2026-11-26-comprehensive-guide-to-using-the-dollar-cost-averaging-calcu.html</guid>
-      <pubDate>Thu, 26 Nov 2026 17:57:38 +0000</pubDate>
-      <description>Understanding Your Numbers with the Dollar-Cost Averaging Calculator When managing everyday planning, projections, and personal estimates, having a reliabl</description>
     </item>
   </channel>
 </rss>
