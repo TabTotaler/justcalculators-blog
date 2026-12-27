@@ -5,8 +5,15 @@
     <link>https://blog.justcalculators.app/</link>
     <description>Practical guides and tips for using everyday calculators.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 14:32:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:56:23 +0000</lastBuildDate>
     <atom:link href="https://blog.justcalculators.app/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Comprehensive Guide to Using the Gross to Net Calculator</title>
+      <link>https://blog.justcalculators.app/posts/2026-12-27-comprehensive-guide-to-using-the-gross-to-net-calculator.html</link>
+      <guid isPermaLink="true">https://blog.justcalculators.app/posts/2026-12-27-comprehensive-guide-to-using-the-gross-to-net-calculator.html</guid>
+      <pubDate>Sun, 27 Dec 2026 14:56:23 +0000</pubDate>
+      <description>Understanding Your Numbers with the Gross to Net Calculator When managing everyday planning, projections, and personal estimates, having a reliable gross t</description>
+    </item>
     <item>
       <title>Comprehensive Guide to Using the Dropshipping Profit Calculator</title>
       <link>https://blog.justcalculators.app/posts/2026-12-26-comprehensive-guide-to-using-the-dropshipping-profit-calcula.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://blog.justcalculators.app/posts/2026-12-07-comprehensive-guide-to-using-the-npv-calculator.html</guid>
       <pubDate>Mon, 07 Dec 2026 21:09:06 +0000</pubDate>
       <description>Understanding Your Numbers with the NPV Calculator When managing everyday planning, projections, and personal estimates, having a reliable npv calculator m</description>
-    </item>
-    <item>
-      <title>Comprehensive Guide to Using the Rounding Calculator</title>
-      <link>https://blog.justcalculators.app/posts/2026-12-06-comprehensive-guide-to-using-the-rounding-calculator.html</link>
-      <guid isPermaLink="true">https://blog.justcalculators.app/posts/2026-12-06-comprehensive-guide-to-using-the-rounding-calculator.html</guid>
-      <pubDate>Sun, 06 Dec 2026 16:41:42 +0000</pubDate>
-      <description>Understanding Your Numbers with the Rounding Calculator When managing everyday planning, projections, and personal estimates, having a reliable rounding ca</description>
     </item>
   </channel>
 </rss>
