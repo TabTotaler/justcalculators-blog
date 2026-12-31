@@ -5,8 +5,15 @@
     <link>https://blog.justcalculators.app/</link>
     <description>Practical guides and tips for using everyday calculators.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:40:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:52:14 +0000</lastBuildDate>
     <atom:link href="https://blog.justcalculators.app/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Build vs. Buy Analysis: How to Evaluate Costs, Control, and Opportunity</title>
+      <link>https://blog.justcalculators.app/posts/2026-12-31-build-vs-buy-analysis-how-to-evaluate-costs-control-and-oppo.html</link>
+      <guid isPermaLink="true">https://blog.justcalculators.app/posts/2026-12-31-build-vs-buy-analysis-how-to-evaluate-costs-control-and-oppo.html</guid>
+      <pubDate>Thu, 31 Dec 2026 15:52:14 +0000</pubDate>
+      <description>Understanding the Strategic Make vs Buy Decision Whether deciding between engineering a proprietary software module, manufacturing custom parts internally,</description>
+    </item>
     <item>
       <title>Comprehensive Guide to Using the Margin of Safety Calculator</title>
       <link>https://blog.justcalculators.app/posts/2026-12-30-comprehensive-guide-to-using-the-margin-of-safety-calculator.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://blog.justcalculators.app/posts/2026-12-11-mastering-the-treynor-ratio-evaluating-risk-adjusted-returns.html</guid>
       <pubDate>Fri, 11 Dec 2026 00:50:23 +0000</pubDate>
       <description>Understanding Risk-Adjusted Performance Beyond Absolute Returns In modern asset management, evaluating an investment based purely on its raw headline retur</description>
-    </item>
-    <item>
-      <title>Understanding Waist-to-Hip Ratio: A Practical Guide to Measuring Body Composition and Long-Term Health</title>
-      <link>https://blog.justcalculators.app/posts/2026-12-10-understanding-waist-to-hip-ratio-a-practical-guide-to-measur.html</link>
-      <guid isPermaLink="true">https://blog.justcalculators.app/posts/2026-12-10-understanding-waist-to-hip-ratio-a-practical-guide-to-measur.html</guid>
-      <pubDate>Thu, 10 Dec 2026 23:19:13 +0000</pubDate>
-      <description>Why Body Shape Tells a Deeper Health Story Than Total Weight For decades, standard bathroom scales and generalized weight tables served as the primary meth</description>
     </item>
   </channel>
 </rss>
