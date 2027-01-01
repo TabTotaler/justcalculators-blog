@@ -5,8 +5,15 @@
     <link>https://blog.justcalculators.app/</link>
     <description>Practical guides and tips for using everyday calculators.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:52:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:12:06 +0000</lastBuildDate>
     <atom:link href="https://blog.justcalculators.app/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mastering Property Valuation: How to Evaluate Real Estate Deals with a Cap Rate Calculator</title>
+      <link>https://blog.justcalculators.app/posts/2027-01-01-mastering-property-valuation-how-to-evaluate-real-estate-dea.html</link>
+      <guid isPermaLink="true">https://blog.justcalculators.app/posts/2027-01-01-mastering-property-valuation-how-to-evaluate-real-estate-dea.html</guid>
+      <pubDate>Fri, 01 Jan 2027 16:12:06 +0000</pubDate>
+      <description>Understanding Capitalization Rate in Property Valuation In real estate investing, few metrics carry as much weight as the capitalization rate, commonly ref</description>
+    </item>
     <item>
       <title>Build vs. Buy Analysis: How to Evaluate Costs, Control, and Opportunity</title>
       <link>https://blog.justcalculators.app/posts/2026-12-31-build-vs-buy-analysis-how-to-evaluate-costs-control-and-oppo.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://blog.justcalculators.app/posts/2026-12-12-understanding-precise-chronological-age-practical-applicatio.html</guid>
       <pubDate>Sat, 12 Dec 2026 00:57:24 +0000</pubDate>
       <description>Beyond Calendar Years: The Intricacies of Chronological Timing Determining an individual's age might appear as straightforward as subtracting a birth year </description>
-    </item>
-    <item>
-      <title>Mastering the Treynor Ratio: Evaluating Risk-Adjusted Returns and Portfolio Efficiency</title>
-      <link>https://blog.justcalculators.app/posts/2026-12-11-mastering-the-treynor-ratio-evaluating-risk-adjusted-returns.html</link>
-      <guid isPermaLink="true">https://blog.justcalculators.app/posts/2026-12-11-mastering-the-treynor-ratio-evaluating-risk-adjusted-returns.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:50:23 +0000</pubDate>
-      <description>Understanding Risk-Adjusted Performance Beyond Absolute Returns In modern asset management, evaluating an investment based purely on its raw headline retur</description>
     </item>
   </channel>
 </rss>
